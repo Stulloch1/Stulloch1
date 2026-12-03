@@ -119,6 +119,4 @@ I'm always open to talking cybersecurity, sharing ideas, and learning from other
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5A8,50:0F3D8A,100:0B1026&height=110&section=footer" alt="footer" />
 
 </div>
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/2f41c7cd-5ea8-4475-b451-a37161b6c3fb"> 
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/77649969-9910-4994-8b96-74a116cfb2a8">
 -->
